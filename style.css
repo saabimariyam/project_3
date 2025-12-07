@@ -1,0 +1,392 @@
+body {
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+}
+
+/* logo and navbar */
+header {
+    border: 1px black solid;
+    color: black;
+    height: 65px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: lavender;
+    position: fixed;
+}
+
+.headerLogo {
+    margin: 15px;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.headlogoText {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+}
+
+.navbar ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    align-items: center;
+    gap: 50px;
+}
+
+.navbar ul li {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navbar ul li a {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+
+.headerButton {
+    background-color: rgb(132, 132, 251);
+    padding: 0px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    margin: 10px;
+    padding: 5px;
+    height: 32px;
+    width: 160px;
+    font-size: 12px;
+}
+
+.headerButton:hover {
+    color: white;
+}
+
+/* first heading*/
+.firstHeading {
+    font-size: 80px;
+    font-weight: 900;
+    padding-top: 75px;
+    padding-left: 30px;
+    text-transform: uppercase;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0px;
+    border-bottom: 1px black solid;
+}
+
+.firsttext2 {
+    color: rgb(132, 132, 251);
+}
+
+/* first section */
+.content1 {
+    display: flex;
+    border-radius: none;
+    border: black;
+    height: 420px;
+}
+
+.content1_Image {
+    display: flex;
+}
+
+.content1_box {
+    background-color: lavender;
+    height: 420px;
+}
+
+.content1_headline {
+    text-transform: uppercase;
+    font-size: 50px;
+    font-weight: 800;
+    margin: 15px;
+    padding: 10px;
+    margin-bottom: 90px;
+}
+
+.content1_paragraph {
+    margin: 15px;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.content1_about {
+    margin: 30px;
+    padding: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* second section*/
+.content2 {
+    display: flex;
+    border: black solid 1px;
+    height: 550px;
+    width: 100%;
+}
+
+.content2_box {
+    border: black solid 1px;
+    padding: 25px;
+    background-color: lavender;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+    box-sizing: border-box;
+}
+
+.content2_headline {
+    font-weight: 900;
+    font-size: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.content2_paragraph {
+    font-size: 18px;
+    color: black;
+    align-items: left;
+    margin-top: 200px;
+    font-weight: bold;
+}
+
+.content2_image {
+    object-fit: cover;
+    width: 50%;
+}
+
+/* second heading */
+.secondHeading {
+    font-size: 90px;
+    font-weight: 900;
+    letter-spacing: 0;
+    padding-left: 15px;
+    background-color: aliceblue;
+    text-align: center;
+    justify-content: center;
+}
+
+.secondtext2 {
+    color: rgb(132, 132, 251);
+}
+
+/* third section */
+
+.content3 {
+    border: 1px black solid;
+    width: 100%;
+    height: 620px;
+    display: flex;
+}
+
+.content3_box {
+    background-color: lavender;
+    width: 40%;
+    display: block;
+}
+
+.smallbox {
+    border: 1px black solid;
+    height: 100px;
+    padding: 15px;
+}
+
+.headline {
+    font-weight: 800;
+    font-size: 35px;
+    text-transform: uppercase;
+    align-items: center;
+}
+
+.content3_smallbox {
+    border: 1px black solid;
+    height: 91px;
+    width: 100%;
+    padding: 15px;
+}
+
+.content3_headline {
+    text-transform: uppercase;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.content3_paragraph {
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.content3Button {
+    background-color: rgb(132, 132, 251);
+    margin: 20px;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #f1f5f9;
+    height: 32px;
+    width: 120px;
+}
+
+.content3Button:hover {
+    color: black;
+    cursor: pointer;
+}
+
+/* fourth section */
+.content4 {
+    height: 300px;
+    width: 100%;
+    background-color: rgb(132, 132, 251);
+    border-bottom: 1px black solid;
+    border-top: 1px black solid;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.content4_headline1 {
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.content4_headline2 {
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 45px;
+}
+
+.content4Button {
+    border-radius: 4px;
+    background-color: #f1f5f9;
+    border: none;
+    height: 30px;
+    width: 160px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.content4Button:hover {
+    background-color: black;
+    color: #f1f5f9;
+    cursor: pointer;
+}
+
+/* final section */
+footer {
+    background-color: #f1f5f9;
+    height: 400px;
+    width: 100%;
+    border-bottom: 1px black solid;
+}
+
+.footerLogo {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    height: 100px;
+}
+
+.footLogo {
+    height: 100px;
+    width: 150px;
+}
+
+.footlogoText {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.footerContent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footContact {
+    padding-top: 130px;
+    margin: 20px;
+}
+
+.contact {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: large;
+}
+
+.contactText {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.contactText a {
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+.click:hover {
+    color: #b6bfc9;
+    cursor: pointer;
+}
+
+.footOpen {
+    padding-top: 150px;
+}
+
+.open {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: large;
+}
+
+.day_hour {
+    display: flex;
+    gap: 30px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.footSocial {
+    padding-top: 140px;
+    margin-right: 20px;
+}
+
+.social {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: large;
+}
+
+.socialText a {
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+    text-decoration: underline;
+}
